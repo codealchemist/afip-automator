@@ -15,7 +15,7 @@ describe('afip.factura.bert', function () {
     browser.window.setRect({ width: 1600, height: 983 })
 
     browser
-      .navigateTo('https://afip.gob.ar/landing/default.asp')
+      .navigateTo('https://arca.gob.ar/landing/default.asp')
       .click('#cajaClaveFiscal > div:nth-of-type(1) span')
       .window.getAllHandles(result => {
         const handle = result.value[1]
