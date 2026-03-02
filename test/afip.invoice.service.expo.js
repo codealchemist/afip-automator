@@ -85,7 +85,7 @@ describe('afip.factura.bert', function () {
       .click('#contenido')
       .pause(1000)
       .click('form > input:nth-of-type(2)')
-      .pause(2 * 60 * 1000)
+      .pause(5 * 60 * 1000)
       .end()
   })
 })
