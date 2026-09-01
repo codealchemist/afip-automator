@@ -31,15 +31,20 @@ describe('afip.factura.bert', function () {
       .click('#buscadorInput')
       .setValue('#buscadorInput', 'monotributo')
       .click('#rbt-menu-item-0 > a')
-      .pause(2000)
+      .pause(3000)
       .window.getAllHandles(result => {
         const handle = result.value[2]
         console.log('HANDLES', result.value)
         browser.window.switchTo(handle)
       })
-      .pause(3000)
-      .waitForElementVisible('#menuLateral > li:nth-of-type(3) > a', 15000)
-      .click('#menuLateral > li:nth-of-type(3) > a')
+      .pause(4000)
+      .useXpath()
+      .waitForElementVisible(
+        '//div[@id="menuLateral"]/li/a[contains(normalize-space(.), "Facturación")]',
+        20000
+      )
+      .click('//div[@id="menuLateral"]/li/a[contains(normalize-space(.), "Facturación")]')
+      .useCss()
       .click('#divRight > div:nth-of-type(1) button.btn-success')
       .pause(1500)
       .window.getAllHandles(result => {
@@ -47,7 +52,7 @@ describe('afip.factura.bert', function () {
         console.log('HANDLES', result.value)
         browser.window.switchTo(handle)
       })
-      .waitForElementVisible("input[type='button']", 10000)
+      .waitForElementVisible("input[type='button']", 25000)
       .click("input[type='button']") // btn_empresa ui-button ui-widget ui-state-default ui-corner-all ui-state-focus
       .click('tr:nth-of-type(1) span.ui-button-text')
       .pause(1000)
