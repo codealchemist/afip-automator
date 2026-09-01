@@ -43,7 +43,9 @@ describe('afip.factura.bert', function () {
         '//div[@id="menuLateral"]/li/a[contains(normalize-space(.), "Facturación")]',
         20000
       )
-      .click('//div[@id="menuLateral"]/li/a[contains(normalize-space(.), "Facturación")]')
+      .click(
+        '//div[@id="menuLateral"]/li/a[contains(normalize-space(.), "Facturación")]'
+      )
       .useCss()
       .click('#divRight > div:nth-of-type(1) button.btn-success')
       .pause(1500)
