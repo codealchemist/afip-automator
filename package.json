@@ -12,10 +12,10 @@
   "author": "Alberto Miranda",
   "license": "ISC",
   "devDependencies": {
-    "nightwatch": "^3.4.1"
+    "nightwatch": "^3.16.0"
   },
   "dependencies": {
-    "inquirer": "^9.2.16",
+    "inquirer": "^9.3.8",
     "pkg-banner": "^1.0.0"
   }
 }
